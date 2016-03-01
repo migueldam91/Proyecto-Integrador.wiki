@@ -49,6 +49,8 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash1.PNG
 -       Register
         https://github.com/migueldam91/Proyecto-Integrador/blob/master/SingUp.PNG
 
+-
+
 
 
 
