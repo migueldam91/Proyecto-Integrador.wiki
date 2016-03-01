@@ -26,6 +26,7 @@ o	Se ha utilizado la fuente gratuita Lighthouse_PersonalUse: http://www.dafont.c
 -	Paleta
 o	Se ha usado la siguiente paleta de colores:
         https://github.com/migueldam91/Proyecto-Integrador/blob/master/Paleta.PNG
+        https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
 
 
