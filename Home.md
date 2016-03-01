@@ -59,6 +59,13 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
 - Logout
   https://github.com/migueldam91/Proyecto-Integrador/blob/master/LogOut.PNG
+
+- Options
+  https://github.com/migueldam91/Proyecto-Integrador/blob/master/elegirOpcion.PNG
+
+- Add Friends
+  https://github.com/migueldam91/Proyecto-Integrador/blob/master/addFrinends.PNG
+  
   
 
 
