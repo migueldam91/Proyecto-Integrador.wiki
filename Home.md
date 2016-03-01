@@ -41,6 +41,10 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash1.PNG
  
 
 -	Log in
+        https://github.com/migueldam91/Proyecto-Integrador/blob/master/LogIn.PNG
+
+-       Register
+
 
 
 
