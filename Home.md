@@ -33,7 +33,7 @@ Diseño
         
 Mock Ups
 
-Splash
+- Splash
 
 Pantalla de Splash para cargar la página principal con una animación de un reloj de arena girando 360º.
 
