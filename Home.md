@@ -22,10 +22,12 @@ Chat & Go ha sido probado virtualmente por los dispositivos Nexus 4 y Nexus 5
 
 Diseño
 -	Fuente
-        Se ha utilizado la fuente gratuita Lighthouse_PersonalUse: http://www.dafont.com/es/lighthouse2.font
+        Se ha utilizado la fuente gratuita Lighthouse_PersonalUse:
+        http://www.dafont.com/es/lighthouse2.font
 
 -	Paleta
 	Se ha usado la siguiente paleta de colores:
+
         https://github.com/migueldam91/Proyecto-Integrador/blob/master/Paleta.PNG
         https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
@@ -36,6 +38,7 @@ Mock Ups
 
 Splash
 Pantalla de Splash para cargar la página principal con una animación de un reloj de arena girando 360º 
+
 https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash1.PNG
 
  
