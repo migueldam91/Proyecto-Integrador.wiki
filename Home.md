@@ -36,7 +36,7 @@ Mock Ups
 Splash
 Pantalla de Splash para cargar la página principal con una animación de un reloj de arena girando 360º 
 
-        https://github.com/migueldam91/Proyecto-Integrador/blob/master/Paleta.PNG
+        
         https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
  
