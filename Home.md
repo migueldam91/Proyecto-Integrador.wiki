@@ -34,26 +34,29 @@ Diseño
 Mock Ups
 
 Splash
-Pantalla de Splash para cargar la página principal con una animación de un reloj de arena girando 360º 
 
-        https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash1.PNG
-        https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
+Pantalla de Splash para cargar la página principal con una animación de un reloj de arena girando 360º.
+
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash1.PNG
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
  
 
--	Log in
-        https://github.com/migueldam91/Proyecto-Integrador/blob/master/LogIn.PNG
+- Log in
+  https://github.com/migueldam91/Proyecto-Integrador/blob/master/LogIn.PNG
 
--       Register
-        https://github.com/migueldam91/Proyecto-Integrador/blob/master/SingUp.PNG
+- Register
+  https://github.com/migueldam91/Proyecto-Integrador/blob/master/SingUp.PNG
 
--       Friends Messages
+- Friends Messages
         
 
 
 
--      Friends 
-       https://github.com/migueldam91/Proyecto-Integrador/blob/master/amigos.PNG
+- Friends 
+  https://github.com/migueldam91/Proyecto-Integrador/blob/master/amigos.PNG
 
+
+- 
 
 
