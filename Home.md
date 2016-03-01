@@ -1,5 +1,6 @@
 
-* Chat & Go
+Chat & Go
+
 Introducción:
 Chat & Go es un proyecto integrador elaborado por los alumnos de 2º de DAM en la Universidad Europea de Madrid que consiste en la mensajería instantánea de archivos multimedia como son fotos y vídeos. Dichos archivos recibidos serán eliminados automaticamente una vez hayan sido visualizados por el usuario receptor.
 
@@ -32,8 +33,10 @@ o	Se ha usado la siguiente paleta de colores:
 Mock Ups
 Splash
 Pantalla de Splash para cargar la página principal con una animación de un reloj de arena girando 360º 
+
  
 
 -	Log in
+
 
 
