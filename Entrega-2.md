@@ -20,12 +20,7 @@
 *Signup Activity: 
 
 ## Aspecto:
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/logoutImagen.png
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/errorImagen.png
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/logoutImagen.png)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/errorImagen.png)
 
-
-
-
-## Error Log:
 ## Otros:
-rdField). **Botón de registro y de cancelar
