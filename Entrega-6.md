@@ -23,7 +23,8 @@ se incluye:
 *Signup Activity: 
 
 ## Aspecto:
-
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/6.0.2.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/6.1.PNG)
 ## Error Log:
 
 ## Otros:
