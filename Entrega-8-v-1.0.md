@@ -13,6 +13,4 @@
 
 ## Aspecto:
 
-## Error Log:
-
 ## Otros:
