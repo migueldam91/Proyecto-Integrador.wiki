@@ -15,7 +15,7 @@
 * 
 
 
-*Signup Activity: 
+
 
 ## Aspecto:
 
@@ -25,4 +25,3 @@
 
 ## Error Log:
 ## Otros:
-rdField). **Botón de registro y de cancelar
