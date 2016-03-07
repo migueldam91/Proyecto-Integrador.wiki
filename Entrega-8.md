@@ -16,4 +16,3 @@
 ## Error Log:
 
 ## Otros:
-1. Se implementa la librería Piccasso a través de gradle,permite visualizar un recurso de imagen online en un ImageView.
