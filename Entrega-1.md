@@ -1,6 +1,6 @@
 ## Fecha/tiempo : 11 – 16 de Diciembre
 
-* ## Objetivo de la entrega:
+## Objetivo de la entrega:
 * Configuración del entorno Android Studio con las últimas actualizaciones del sdk de Android.
 * Creación de plantilla de login y signup
 * Plantilla MainActivity: hereda AppCompat para garantizar compatibilidad retroactiva, se implementa TabLayout para mostrar los fragments de la aplicación
