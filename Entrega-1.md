@@ -13,5 +13,6 @@
 *Signup Activity: 
 
 ## Aspecto:
-
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/1.0.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/1.1.PNG)
 ## Otros:
