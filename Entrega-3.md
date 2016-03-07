@@ -1,4 +1,4 @@
-## Fecha/tiempo : 22 de Diciembre – 8 de Enero
+## Fecha/tiempo : 8 de Enero - 13 de Enero
 
 ## Objetivo de la entrega:
 * 
