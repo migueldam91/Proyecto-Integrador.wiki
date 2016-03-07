@@ -6,11 +6,12 @@
 
 ## Cambios en Modelo
 1. Clase MessageAdapter.java, hereda de la clase Parse para poder ser enviado,
-se incluye: a.	Los ids destinatarios
-b.	El nombre del archivo
-c.	El tipo de archivo, una imagen o video.
-d.	El id del remitente
-e.	El nombre del usuario remitente.
+se incluye: 
+* Los ids destinatarios
+* El nombre del archivo
+* El tipo de archivo, una imagen o video.
+* El id del remitente
+* El nombre del usuario remitente.
 2. RecipientActivity.java: filtra el tipo de fichero(foto,video) que se va a subir a Parse. La clasificación queda recogida en la clase ParseConstants.java
 3. FileHelper.java: permite transformar el fichero multimedia(foto,video) a bytes, y reducirlo para una transferencia más ligera.
 
