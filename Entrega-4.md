@@ -15,6 +15,6 @@
 
 
 ## Cambios en Interfaz/Diseño
-* 
+* EditFriends Activity
 * 
 * 
