@@ -8,12 +8,9 @@
 
 ## Cambios en Modelo
 1. Utilización clase de la API parse.com, ParseQuery: para poder hacer una query en nuestro backend. 
-2. Visualización del archivo, y llamada al intent implícito en función del tipo de mensaje.
-
-
 
 ## Cambios en Interfaz/Diseño
-* ViewImageActivity.java: permite mostrar el contenido del mensaje, tiene un temporizador que trás sus 10 segundos se borra el mensaje
+* ViewImageActivity.java: permite visualizar el contenido del mensaje, llama al intent implícito de reproducción de video en el caso de que lo sea.
 * Clase MessageAdapter.java y hereda ArrayAdapter, permite introducir un layout en un listview.
 * Clase local ViewHolder, recoge los elementos visuales que se cargan en el MessageAdapter
 
