@@ -1,5 +1,3 @@
-
-Chat & Go
 ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/Banner.PNG)
 Introducción:
 Chat & Go es un proyecto integrador elaborado por los alumnos de 2º de DAM en la Universidad Europea de Madrid que consiste en la mensajería instantánea de archivos multimedia como son fotos y vídeos. Dichos archivos recibidos serán eliminados automaticamente una vez hayan sido visualizados por el usuario receptor.
