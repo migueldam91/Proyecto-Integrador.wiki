@@ -11,7 +11,7 @@
 * MainActivity: TabLayout
 * Login Activity: RelativeLayout
 1. dos editexts (usernameField y passwordField).
-2. botón de logeo (loginButton)
+1. botón de logeo (loginButton)
 *Signup Activity: 
 1. tres editexts (usernameField,passwordField,emailField).
-2. Botón de registro y de cancelar
+1. Botón de registro y de cancelar
