@@ -41,23 +41,24 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
  
 
 - Log in
-  https://github.com/migueldam91/Proyecto-Integrador/blob/master/LogIn.PNG
+
+  ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/LogIn.PNG)
 
 - Register
-  https://github.com/migueldam91/Proyecto-Integrador/blob/master/SingUp.PNG
+  ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/SingUp.PNG)
 
 - Friends Messages
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/mensajes.PNG
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/mensajes.PNG)
 
 - Friends 
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/amigos.PNG
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/amigos.PNG)
 
 - Options
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/seleccionarOpcion.PNG
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/seleccionarOpcion.PNG)
 
 
 -Creditos y Logout
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/opciones.PNG
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/opciones.PNG)
 
   
   
