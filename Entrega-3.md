@@ -16,6 +16,7 @@
 
 
 ## Aspecto:
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/ListView.PNG
 
 
 
