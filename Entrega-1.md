@@ -8,3 +8,10 @@
 ## Cambios en Modelo
 
 ## Cambios en Interfaz/Diseño
+* MainActivity: TabLayout
+* Login Activity: RelativeLayout
+**dos editexts (usernameField y passwordField).
+**botón de logeo (loginButton)
+*Signup Activity: 
+**tres editexts (usernameField y passwordField).
+**Botón de registro y de cancelar
