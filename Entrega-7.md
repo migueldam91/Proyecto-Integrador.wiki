@@ -15,7 +15,7 @@
 * Clase local ViewHolder, recoge los elementos visuales que se cargan en el MessageAdapter
 
 ## Aspecto:
-![](https://github.com/migueldam91/Proyecto-Integrador/commit/a98dfb1764bdd4258f97f41aaaceaa4766486807)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/a98dfb1764bdd4258f97f41aaaceaa4766486807/8.0.PNG)
 ## Error Log:
 
 ## Otros:
