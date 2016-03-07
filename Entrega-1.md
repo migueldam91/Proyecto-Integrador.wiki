@@ -10,13 +10,7 @@
 ## Cambios en Interfaz/Diseño
 * MainActivity: TabLayout
 * Login Activity: RelativeLayout
-1. dos editexts (usernameField y passwordField).
-1. botón de logeo (loginButton)
 *Signup Activity: 
-1. tres editexts (usernameField,passwordField,emailField).
-1. Botón de registro y de cancelar
-
-Cada botón lanza un intent hacia la MainActivity, a este intent se le añaden dos flags; FLAG_ACTIVITY_CLEAR_TASK y Intent.FLAG_ACTIVITY_NEW_TASK, la primera de ellas sirve para limpiar la pila de actividades de la aplicación, y la segunda inicializa una tarea, es decir, pone en primer lugar de la misma pila la actividad Main.
 
 ## Aspecto:
 
