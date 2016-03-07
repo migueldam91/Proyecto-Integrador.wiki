@@ -1,7 +1,7 @@
 ## Fecha/tiempo : 01 de Marzo - 06 de Marzo
 
 ## Objetivo de la versión:
-* Adaptar al patrón de diseño Material Design.
+* Adaptar al patrón de diseño Material Design y a los tamaños de las pantallas.
 * Ganar simplicidad en el layout.
 
 ## Cambios en Modelo
@@ -16,5 +16,6 @@
 ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.4.0.PNG)
 ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/V.1.4.1.PNG)
 ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/V.1.4.2.PNG)
+<br/>
 ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/V.1.4.3.PNG)
 ## Otros:
