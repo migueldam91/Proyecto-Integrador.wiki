@@ -16,7 +16,6 @@
 
 ## Aspecto:
 ![](https://github.com/migueldam91/Proyecto-Integrador/blob/a98dfb1764bdd4258f97f41aaaceaa4766486807/8.0.PNG)
-## Error Log:
 
 ## Otros:
 1. Se implementa la librería Picasso a través de gradle,permite visualizar un recurso de imagen online en un ImageView.
