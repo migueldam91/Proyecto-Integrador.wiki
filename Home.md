@@ -58,7 +58,7 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
 
 - Logout
-  https://github.com/migueldam91/Proyecto-Integrador/blob/master/LogOut.PNG
+
 
 - Options
 
