@@ -10,5 +10,7 @@
 * Generar los archivos de layout .xml para dispositivos marcados como Large de las actividades Main, Login, SignUp, Splash. Así como de los fragmentos Friend e Inbox. Y para la orientación landscape (horizontal) de Login y Signup.
  
 ## Aspecto:
-
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.3.1.prelargeLandscape.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.3.1.prelargeLandscape.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.3.1.prelargeLandscape.PNG)
 ## Otros:
