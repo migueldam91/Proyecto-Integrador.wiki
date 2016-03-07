@@ -7,7 +7,7 @@
 * Cargar videos
 
 ## Cambios en Modelo
-1. Utilización clase de la API parse.com, ParseQuery: para poder hacer una query en nuestro backend. 
+1. Utilización clase de la API parse.com, ParseQuery: para poder hacer la query que nos devuelve los mensajes nuevos.
 
 ## Cambios en Interfaz/Diseño
 * ViewImageActivity.java: permite visualizar el contenido del mensaje, llama al intent implícito de reproducción de video en el caso de que lo sea.
