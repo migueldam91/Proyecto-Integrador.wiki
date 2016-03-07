@@ -64,8 +64,7 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
 
 - Add Friends
-  https://github.com/migueldam91/Proyecto-Integrador/blob/master/addFrinends.PNG
-  
-  
 
+  
+  
 
