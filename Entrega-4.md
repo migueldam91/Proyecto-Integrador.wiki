@@ -8,6 +8,8 @@
 * Eliminando de nuestra lista de amigos
 * Añadiendo checks … cuando la lista está cargada
 * Mostrando nuestra lista de amigos 
+
+
 ## Cambios en Modelo
 * 
 
