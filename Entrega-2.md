@@ -5,6 +5,7 @@
 * Una BBDD integrada en la nube que funcionará con Parse.com
 
 ## Cambios en Modelo
+*
 
 ## Cambios en Interfaz/Diseño
 * 
