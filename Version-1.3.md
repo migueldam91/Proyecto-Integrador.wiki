@@ -1,1 +1,14 @@
-d
+## Fecha/tiempo : 23 de Febrero - 01 de Marzo
+
+## Objetivo de la versión:
+* Adaptar layouts a pantallas de los últimos lanzamientos de Google (Nexus 7) 800x1280, (Nexus 5) 1080x1920, (Nexus 6P) 1440x2560, (Nexus 10) 2560x1600
+
+## Cambios en Modelo
+
+## Cambios en Interfaz/Diseño
+* ImageAdapter.java: el adaptador del contenedor de las imagenes, ajusta el tamañano de las imágenes en función de la densidad de píxeles que tiene la pantalla.
+* Generar los archivos de layout .xml para dispositivos marcados como Large de las actividades Main, Login, SignUp, Splash. Así como de los fragmentos Friend e Inbox. Y para la orientación landscape (horizontal) de Login y Signup.
+ 
+## Aspecto:
+
+## Otros:
