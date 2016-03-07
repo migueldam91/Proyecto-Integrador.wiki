@@ -13,8 +13,8 @@
 * Menú Item para desconexión
 * Barra de progreso para aumentar la usabilidad de la aplicación, informa al usuario que se está realizando la operación.
 * Comprobación de errores en Signup y Login y advertencia por Dialog.
-o Campos vacíos
-o Email incorrectos: al menos arroba y extensión
+ - Campos vacíos
+ - Email incorrectos: al menos arroba y extensión
 
 
 *Signup Activity: 
