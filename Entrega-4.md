@@ -1,4 +1,4 @@
-## Fecha/tiempo : 10 de Enero - 15 de Enero
+## Fecha/tiempo : 13 de Enero - 15 de Enero
 
 ## Objetivo de la entrega:
 * Añadiendo la pantalla para añadir amigos
