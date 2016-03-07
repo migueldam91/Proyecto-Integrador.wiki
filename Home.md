@@ -54,7 +54,6 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
 
 
 - Friends 
-  https://github.com/migueldam91/Proyecto-Integrador/blob/master/amigos.PNG
 
 
 - Logout
