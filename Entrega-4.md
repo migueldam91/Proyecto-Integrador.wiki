@@ -16,5 +16,5 @@
 
 ## Cambios en Interfaz/Diseño
 * EditFriends Activity
-* 
+* ParseConstants Activity
 * 
