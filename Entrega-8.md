@@ -1,12 +1,15 @@
-## Fecha/tiempo : 26 – 29 de Enero
+## Fecha/tiempo : 29 de Enero - 3 de Febrero
 
 ## Objetivo de la entrega:
 * Añadir un contador a las imágenes
 * Borrar todo el mensaje
 
 ## Cambios en Modelo
-* Timer en ViewImageActivity.java: para ## Cambios en Interfaz/Diseño
 
+* Modificación de los destinatarios del mensaje, para que no aparezca de nuevo en la lista del usuario.
+
+## Cambios en Interfaz/Diseño
+* Timer en ViewImageActivity.java: la clase de la API de Java es suficiente para conseguir una autodestrucción de la foto/video en 10 segundos.
 
 ## Aspecto:
 
