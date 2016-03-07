@@ -6,7 +6,7 @@ Chat & Go es un proyecto integrador elaborado por los alumnos de 2º de DAM en l
 
 Requisitos:
 -	Sistema Operativo: Android
--	SDK Minima: API 16, Android 4.1.x (Jelly Bean)
+-	SDK Minima: API 15, Android 4.1.x (Jelly Bean)
 -	Compilación con JDK 1.7
 -	Dispositivos: Smartphones y Tablet
 
@@ -18,7 +18,7 @@ Cámara frontal o trasera
 
 Virtualización y Pruebas
 
-Chat & Go ha sido probado virtualmente por los dispositivos Nexus 4 y Nexus 5
+Chat & Go ha sido probado virtualmente por los dispositivos Nexus 4, Nexus 5, Nexus 6P, Nexus 7 y Nexus 10
 
 Diseño
 -	Fuente
