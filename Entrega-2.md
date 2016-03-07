@@ -1,4 +1,4 @@
-## Fecha/tiempo : 11 – 16 de Diciembre
+## Fecha/tiempo : 22 de Diciembre – 8 de Enero
 
 ## Objetivo de la entrega:
 * Primera conexión con el backend de nuestro proyecto.
