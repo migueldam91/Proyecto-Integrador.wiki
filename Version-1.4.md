@@ -5,6 +5,7 @@
 * Ganar simplicidad en el layout.
 
 ## Cambios en Modelo
+* Problema a la hora de visualizar una imagen recibida, de la galería de imagenes del emisor.
 
 ## Cambios en Interfaz/Diseño
 * Icono de la aplicación
