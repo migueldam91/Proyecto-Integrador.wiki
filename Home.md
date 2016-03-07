@@ -49,17 +49,15 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/Splash2.PNG
   https://github.com/migueldam91/Proyecto-Integrador/blob/master/SingUp.PNG
 
 - Friends Messages
-        
-
-
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/mensajes.PNG
 
 - Friends 
-
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/amigos.PNG
 
 - Logout
 
-
 - Options
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/opciones.PNG
 
 
 - Add Friends
