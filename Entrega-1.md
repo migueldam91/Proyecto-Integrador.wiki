@@ -20,5 +20,4 @@ Cada botón lanza un intent hacia la MainActivity, a este intent se le añaden d
 
 ## Aspecto:
 
-## Error Log:
 ## Otros:
