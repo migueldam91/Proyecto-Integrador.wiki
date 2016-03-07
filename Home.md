@@ -55,11 +55,11 @@ https://github.com/migueldam91/Proyecto-Integrador/blob/master/mensajes.PNG
 https://github.com/migueldam91/Proyecto-Integrador/blob/master/amigos.PNG
 
 - Options
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/opciones.PNG
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/seleccionarOpcion.PNG
 
 
 -Creditos y Logout
-https://github.com/migueldam91/Proyecto-Integrador/blob/master/seleccionarOpcion.PNG
+https://github.com/migueldam91/Proyecto-Integrador/blob/master/opciones.PNG
 
   
   
