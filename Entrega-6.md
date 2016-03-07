@@ -14,6 +14,7 @@ se incluye:
 1. * El nombre del usuario remitente.
 2. RecipientActivity.java: filtra el tipo de fichero(foto,video) que se va a subir a Parse. La clasificación queda recogida en la clase ParseConstants.java
 3. FileHelper.java: permite transformar el fichero multimedia(foto,video) a bytes, y reducirlo para una transferencia más ligera.
+4. UtilSingleton.java
 
 
 ## Cambios en Interfaz/Diseño
