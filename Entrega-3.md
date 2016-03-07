@@ -6,12 +6,10 @@
 
 ## Cambios en Modelo
 * 
-* 
-* 
 
 ## Cambios en Interfaz/Diseño
-* 
-* 
+* Listview para visualizar items
+* Seccion de Amigos y Mensajes
 * 
 
 
