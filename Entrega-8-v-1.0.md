@@ -14,3 +14,5 @@
 ## Aspecto:
 
 ## Otros:
+Testing de la LoginActivity con la api AndroidTest.
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/8.1.PNG)
