@@ -19,10 +19,10 @@
 
 *Signup Activity: 
 
-
-
-
 ## Aspecto:
+
+
+
 
 ## Error Log:
 ## Otros:
