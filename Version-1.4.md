@@ -14,7 +14,7 @@
 
 ## Aspecto:
 ![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.4.0.PNG)
-![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.4.1.PNG)
-![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.4.2.PNG)
-![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.1.4.3.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/V.1.4.1.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/V.1.4.2.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/V.1.4.3.PNG)
 ## Otros:
