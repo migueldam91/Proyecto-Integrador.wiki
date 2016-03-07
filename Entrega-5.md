@@ -1,4 +1,4 @@
-## Fecha/tiempo : 20 de Enero
+## Fecha/tiempo : 15 de Enero - 20 de Enero
 
 ## Objetivo de la entrega:
 * Añadiendo un botón cámara de fotos en el Action Bar
