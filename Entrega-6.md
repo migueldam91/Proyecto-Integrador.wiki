@@ -19,8 +19,9 @@ se incluye:
 
 ## Cambios en Interfaz/Diseño
 * RecipientActivity, hija MainActivity con orientación vertical.
-1. ListView, carga la lista de amigos
-2. Menú item dinámico en función de si hay destinatarios seleccionados
+1. Diseño chocolate - se elige la paleta de colores de la aplicación. 
+2. ListView, carga la lista de amigos
+3. Menú item dinámico en función de si hay destinatarios seleccionados
 *Signup Activity: 
 
 ## Aspecto:
