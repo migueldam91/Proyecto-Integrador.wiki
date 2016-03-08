@@ -6,7 +6,7 @@
 
 
 ## Cambios en Modelo
-* Hacer una foto mediante un Intent
+* Hacer una foto mediante un implicit Intent
 * Comprobar el almacenamiento externo
 * Configurar donde se guardan las fotos
 
