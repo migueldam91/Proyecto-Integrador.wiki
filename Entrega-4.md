@@ -16,3 +16,9 @@
 ## Cambios en Interfaz/Diseño
 * EditFriends Activity
 * ParseConstants Activity
+
+## Aspecto: 
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.4.0.PNG)
+![](https://github.com/migueldam91/Proyecto-Integrador/blob/master/v.4.1.PNG)
+
+## Otros:
